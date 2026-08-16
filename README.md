@@ -1,2 +1,2 @@
 # Albrcsnet
-Chatting with frinds
+Chatting with frinds in wi-fi internet
